@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.4](https://github.com/firestartr-pro/firestartr/compare/v3.3.3...v3.3.4) (2026-12-29)
+
+
+### Bug Fixes
+
+* issue with expired key ([#429](https://github.com/firestartr-pro/firestartr/issues/429)) ([9c53f58](https://github.com/firestartr-pro/firestartr/commit/9c53f5883935ac812929b9c6ae0850cfa7df19db))
+
 ## [3.3.3](https://github.com/firestartr-pro/firestartr/compare/v3.3.2...v3.3.3) (2026-12-24)
 
 
